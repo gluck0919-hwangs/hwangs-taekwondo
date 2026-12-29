@@ -1,0 +1,21 @@
+{
+  "name": "황스익스트림태권도",
+  "short_name": "황스태권도",
+  "description": "인천 검단구 당하동 황스익스트림태권도 시간표·영상·수강료·상담 안내",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0c0c0e",
+  "theme_color": "#0c0c0e",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
