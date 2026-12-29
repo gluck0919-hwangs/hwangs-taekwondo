@@ -4,8 +4,8 @@
   "description": "인천 검단구 당하동 황스익스트림태권도 시간표·영상·수강료·상담 안내",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#f6f7f9",
-  "theme_color": "#f6f7f9",
+  "background_color": "#fffdf5",
+  "theme_color": "#ffd200",
   "icons": [
     {
       "src": "icon-192.png",
